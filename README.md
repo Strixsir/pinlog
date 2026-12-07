@@ -51,17 +51,20 @@ Upload the new files to the same repository (Add file → Upload files, then com
 
 The layout follows the pattern food diaries such as Cronometer made familiar: a dark menu on the left, the day in the middle, and a calendar and quick facts on the right. On a phone the menu moves to the bottom bar and the side cards follow the day.
 
-**Diary: what did I take, and what's left?**
-- The arrows at the top (or the calendar on the right) move between days. Every day uses the same layout, so going back to yesterday to add something you forgot works exactly like today.
+**Doses are set as a weekly total.** When you add a compound or edit its schedule, you enter the total for the week (for example 500 mg) and pick how often (twice a week). PinLog splits it into each dose (250 mg, 1.00 mL at 250 mg/mL) and shows the injection days on a Mon to Sun strip. Change the frequency and the split updates, so 500 mg every other day becomes 142.9 mg each time. Dose steps (titration) are weekly totals too. Compounds taken only when needed keep an amount per use.
+
+**Diary: the week at a glance, today up front.**
+- The arrows at the top (or the calendar on the right) move between days. Going back to yesterday to add something you forgot works exactly like today.
 - Four buttons add to the day you're looking at: **Dose**, **Body** (weight and other measurements), **Bloodwork** and **Note**. On a past day they use that date.
-- When something is due, a strip at the top shows how much to draw and which site to use, with **Log it** and **Skip**.
-- Entries are grouped into Morning, Afternoon, Evening and Other. Each band header totals what you took in it, for example "500 mg Test C • 1 to go". Every row shows the time, the amount and unit, and the volume.
-- Tap a circle to log a dose. On a past day, a dashed circle marks a dose that wasn't logged; tap it to log it at its scheduled time. Tap a name to change the dose, site, time or notes.
-- **Dose summary** shows three rings: doses taken, planned and remaining. **Amounts** sets each compound against your plan, for the day or the whole week, for example "500 / 250 mg, 250 mg over plan".
-- **On-schedule scores** shows the share of planned doses you logged in the last 30 days, for all compounds together and for each one.
-- **Plot my levels** draws estimated levels for the injected esters in your plan, right on the page. **Adjust in plotter** opens the full plotter.
-- **This week** is a grid of amounts per day. Tap a day to open it.
-- On the right: a month calendar (days with entries are tinted), your next injection site, supply left, and your latest weight and bloodwork.
+- **This week** is a seven-day organizer, like a weekly pill box. Every dose is a pill in its compound's colour with the amount on it. A solid pill with a tick has been taken, a hollow pill is still to take, and a red striped pill with a cross was missed. Each day fills from the bottom as you take its planned doses, and a finished day gets a tick on its lid.
+- Today's compartment is the largest and glows. Tap any other day to open it; the week arrows move a week at a time.
+- Under the organizer is the day you picked: each dose with what to draw and which site, and a **Log** button (**Log all** when several are due). Taken doses show the time and site, with daily totals for split doses ("Test C: 500 mg today in 2 doses (2.00 mL)"). A past day's missed doses can be logged at their scheduled time. A finished or empty day says when the next dose is.
+- **Anabolic load** totals the week's anabolic steroids in mg (testosterone, nandrolone, oxymetholone and similar), with a bar per compound showing what's taken and what's left. Other compounds, such as GH in IU, are listed beside it. Change what counts in a compound's **Details**.
+- **Active inventory** draws each open vial or bottle with how full it is ("8 / 10 mL, 8 doses left"). Low ones turn red.
+- **On-schedule scores** and **Plot my levels** work as before.
+- On the right: a month calendar (days with entries are tinted), your next injection site, and your latest weight and bloodwork.
+
+**Colours mean the same thing everywhere.** Orange is today and the main action. For a dose, green means taken, orange due now, red missed or overdue, and grey skipped. Each compound is coloured by drug type: navy for testosterone, lavender for other injectable steroids (nandrolone, trenbolone and the like), teal for oral steroids, plum for GH and peptides, slate for support meds (anastrozole, hCG, cabergoline). A second compound of the same type gets a second shade. Supply bars and vials go green, then amber at about five weeks left, then red when you're running out. Pink is body measurements and red is bloodwork. To pick a colour yourself, open a compound's **Details**. The colour pairs were checked to stay distinct for red-green colour blindness.
 
 **Notes.** Write how you feel, side effects or questions for your doctor. Quick-add phrases ("Pin pain", "Poor sleep", "Acne") make it one tap. Notes show in the diary at the time you wrote them and are included in backups.
 
